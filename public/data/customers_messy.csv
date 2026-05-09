@@ -1,0 +1,52 @@
+customer_id,name,email,phone,country,signup_date,plan
+C001,John Smith,john@example.com,555-1234,USA,2024-01-15,Premium
+C001,Jon Smith,jon@example.com,555-5678,usa,01/15/2024,Premium
+C002,Jane Doe,jane@example.com,,Canada,2024-02-10,Standard
+C003,Bob Johnson,bob@example,555-9012,USA,15-02-2024,Premium
+C004,Alice Brown,alice@.com,555-3456,United States,2024-02-20,Basic
+C005,Carol White,carol@example.com,,UK,2024-03-05,Premium
+C006,David Lee,david.lee@,555-6789,France,2024-03-12,Standard
+C007,Eve Taylor,eve@example.com,555-7890,Germany,2024-03-25,Premium
+C008,Frank Miller,,555-8901,spain,2024-04-01,Standard
+C009,Grace Young,grace@example.com,555-9012,USA,April 5 2024,Premium
+C010,Henry King,henry@domain,555-1111,canada,2024-04-15,Basic
+C011,Ivy Davis,ivy@example.com,555-2222,USA,2024-04-20,Premium
+C012,Jack Wilson,invalid.email,555-3333,usa,04-20-2024,Standard
+C013,Karen Thomas,karen@example.com,,Mexico,2024-05-01,Premium
+C014,Liam Jackson,liam@example.com,555-5555,USA,2024-05-10,Standard
+C015,Megan Harris,megan@example.com,,United States,May 15 2024,Premium
+C016,Nathan Clark,nathan@.com,555-7777,Canada,2024-05-20,Standard
+C017,Olivia Lewis,olivia@example.com,555-8888,usa,2024-05-25,Premium
+C018,Peter Walker,peter@example,555-9999,USA,2024-06-01,Standard
+C019,Quinn Young,quinn@example.com,,France,2024-06-10,Premium
+C020,Rachel Moore,rachel@example.com,555-1212,UK,2024-06-15,Basic
+C021,Steven Taylor,steven@.com,555-1313,USA,Jun 20 2024,Premium
+C022,Tina Anderson,,555-1414,canada,2024-06-25,Standard
+C023,Uma Martin,uma@example.com,555-1515,USA,2024-07-01,Premium
+C024,Victor Martinez,victor@example,555-1616,Mexico,2024-07-10,Standard
+C025,Wendy Thompson,wendy@example.com,,USA,2024-07-15,Premium
+C026,Xavier Garcia,xavier@domain,555-1818,Spain,2024-07-20,Basic
+C027,Yara Rodriguez,yara@example.com,555-1919,USA,07-25-2024,Premium
+C028,Zachary Lee,zachary@.com,555-2020,Canada,2024-08-01,Standard
+C029,Aisha Khan,aisha@example.com,,USA,2024-08-10,Premium
+C030,Benjamin Scott,benjamin@example,555-2222,usa,2024-08-15,Standard
+C031,Chloe Green,chloe@,555-2323,France,Aug 20 2024,Premium
+C032,Daniel Adams,daniel@example.com,555-2424,United States,2024-08-25,Standard
+C033,Emma Nelson,emma@example.com,,UK,2024-09-01,Premium
+C034,Felix Carter,felix@example,555-2626,Canada,2024-09-10,Basic
+C035,Gemma Mitchell,gemma@example.com,555-2727,USA,09-15-2024,Premium
+C036,Hugo Perez,hugo@.com,,Mexico,2024-09-20,Standard
+C037,Iris Roberts,iris@example.com,555-2929,USA,2024-09-25,Premium
+C038,Jack Phillips,,555-3030,USA,September 30 2024,Standard
+C039,Katherine Campbell,katherine@example,555-3131,France,2024-10-05,Premium
+C040,Liam Parker,liam@example.com,,Canada,2024-10-10,Standard
+C041,Mia Evans,mia@,555-3333,USA,2024-10-15,Premium
+C042,Noah Edwards,noah@example.com,555-3434,usa,10-20-2024,Basic
+C043,Olivia Collins,olivia@example.com,,United Kingdom,2024-10-25,Premium
+C044,Patrick Reeves,,555-3636,Germany,2024-11-01,Standard
+C045,Quinn Morris,quinn@example,555-3737,USA,2024-11-10,Premium
+C046,Rachel Rogers,rachel@example.com,555-3838,Canada,Nov 15 2024,Standard
+C047,Samuel Reed,samuel@domain,555-3939,Mexico,2024-11-20,Premium
+C048,Tanya Cook,tanya@example.com,,USA,2024-11-25,Basic
+C049,Usman Morgan,,555-4141,France,2024-12-01,Premium
+C050,Victoria Bell,victoria@example,555-4242,USA,2024-12-10,Standard
