@@ -1,0 +1,51 @@
+sdd:
+  version: "1.0"
+  project: flowForge
+  initialized: "2026-05-09"
+  artifact_store: openspec
+
+context: |
+  flowForge Agent — Hackathon MVP for generative UI interfaces.
+  Upload CSV → profile → detect quality issues → suggest transformations
+  → approve via dynamic UI → apply cleaning with pandas → export CSV.
+  Stack: Next.js + React (frontend), FastAPI + pandas (backend).
+  No auth, no multi-user, local demo only.
+
+stack:
+  frontend:
+    framework: Next.js
+    language: TypeScript
+    ui_library: React
+    state: React hooks / context
+  backend:
+    framework: FastAPI
+    language: Python
+    data: pandas
+    output: CSV
+
+strict_tdd: false
+
+testing:
+  strict_tdd: false
+  reason: "Greenfield project — no test runner configured yet"
+  layers:
+    unit: false
+    integration: false
+    e2e: false
+  coverage: false
+
+phases:
+  proposal:
+    artifact: openspec/changes/{name}/proposal.md
+  spec:
+    artifact: openspec/changes/{name}/spec.md
+  design:
+    artifact: openspec/changes/{name}/design.md
+  tasks:
+    artifact: openspec/changes/{name}/tasks.md
+  apply:
+    artifact: openspec/changes/{name}/apply-progress.md
+  verify:
+    artifact: openspec/changes/{name}/verify-report.md
+  archive:
+    artifact: openspec/changes/archive/{name}/archive-report.md
